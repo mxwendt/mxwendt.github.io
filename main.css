@@ -1,0 +1,127 @@
+@import url("assets/fonts/manrope/font.css");
+
+:root {
+    --fontManrope: "Manrope", serif;
+    --colorBlack: #121212;
+    --colorWhite: #ffffff;
+    --colorSnow: #f1f0eb;
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    font-family: var(--fontManrope);
+    /*color: var(--themeColor);*/
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--colorBlack);
+    background-color: var(--colorSnow);
+}
+
+main {
+    padding: 2rem;
+}
+
+h1 {
+    font-size: 64px;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+    margin-bottom: 3rem;
+}
+
+p.highlight {
+    font-size: 44px;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+    max-width: 1200px;
+}
+
+code {
+    background-color: var(--colorWhite);
+    border-radius: 4px;
+    padding: 2px 4px;
+}
+
+details > summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+details > ul {
+    max-width: 1200px;
+    margin-left: 3px;
+    border-left: 1px solid var(--colorBlack);
+}
+
+details > ul > li {
+    list-style: none;
+}
+
+details.details-contact > ul > li > a {
+    display: flex;
+    align-items: center;
+}
+
+details.details-contact > ul > li > a > img {
+    height: 18px;
+    width: 18px;
+    margin-right: 0.5rem;
+}
+
+footer {
+    padding: 1rem 0 3rem;
+}
+
+footer ul {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+footer ul li {
+    list-style: none;
+}
+
+footer ul li > a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    padding: 1rem;
+    background-color: var(--colorSnow);
+}
+
+footer ul li > a:hover,
+footer ul li > a:focus {
+    background-color: var(--colorWhite);
+    transition: background-color 0.2s ease-in-out;
+}
+
+footer ul li + li {
+    margin-left: 1rem;
+}
+
+footer img {
+    height: 24px;
+    width: 24px;
+}
+
+.projects ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: start;
+    gap: 1.5rem;
+}
+
+.projects li {
+    background-color: var(--colorWhite);
+    border-radius: 4px;
+    padding: 2px 4px;
+    list-style: none;
+    max-width: 300px;
+    padding: 2rem 1.5rem;
+}
+
+.projects li > h3 {
+    margin-top: 0;
+}
